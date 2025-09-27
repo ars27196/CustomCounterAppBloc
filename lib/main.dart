@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:bloc_architecture_app/logic/cubit/counter/cubit/counter_cubit.dart';
 import 'package:bloc_architecture_app/logic/cubit/theme_cubit/theme_cubit_cubit.dart';
 import 'package:bloc_architecture_app/presentation/screens/home_screen/home_screen.dart';
@@ -22,8 +24,8 @@ Future<void> main() async {
     builder: (context) => App()));
 }
 
-Future getTemporaryDirectory() async {
-  return await getApplicationDocumentsDirectory();
+Future<Directory> getTemporaryDirectory() async {
+  return getApplicationDocumentsDirectory();
 }
 
 class App extends StatelessWidget {

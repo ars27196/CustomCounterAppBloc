@@ -1,0 +1,9 @@
+Dart Files:
+     630 total
+Test Files:
+      98 test/widget_test.dart
+📁 File Count:
+Dart Files:       21
+Test Files:        1
+📦 Dependencies:
+2

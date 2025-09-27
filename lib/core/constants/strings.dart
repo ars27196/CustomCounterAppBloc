@@ -1,8 +1,8 @@
 class Strings {
   // App
-  static final appTitle = 'App Name';
+  static const String appTitle = 'App Name';
 
   // HomeScreen
-  static final counterScreenTitle = 'Counter Screen';
-  static final CounterScreenCenterText = 'Welcome to Flutterly!';
+  static const String counterScreenTitle = 'Counter Screen';
+  static const String counterScreenCenterText = 'Welcome to Flutterly!';
 }

@@ -12,6 +12,6 @@ class CounterState {
   }
 
   factory CounterState.fromMap(Map<String, dynamic> map) {
-    return CounterState(counter: map['counter']);
+    return CounterState(counter: map['counter'] as int);
   }
 }
