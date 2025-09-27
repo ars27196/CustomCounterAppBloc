@@ -5,7 +5,7 @@ import '../../core/exceptions/route_exception.dart';
 import '../screens/counter_screen/counter_screen.dart';
 
 class AppRouter {
-  static const String counter = '/';
+  static const String counter = 'counter';
 
   const AppRouter._();
 

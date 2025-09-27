@@ -1,6 +1,7 @@
+import 'package:bloc_architecture_app/presentation/screens/counter_screen/widgets/animation_widget.dart';
+import 'package:bloc_architecture_app/presentation/screens/counter_screen/widgets/stepper_widget.dart';
 import 'package:flutter/material.dart';
 
-import '../../../core/constants/strings.dart';
 
 class CounterScreen extends StatelessWidget {
   CounterScreen({Key? key, required this.title}) : super(key: key);
@@ -10,17 +11,20 @@ class CounterScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: Text(title),
-      ),
+      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
       body: Center(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: <Widget>[
-            Text(
-              Strings.CounterScreenCenterText,
-              style: Theme.of(context).textTheme.headlineSmall,
-            ),
+        child: Stack(
+          alignment: Alignment.center,
+          children: [
+            AnimationWidget(),
+            Positioned(
+              bottom: 49,
+                child: StepperWidget(
+              initialValue: 0,
+              onChanged: (value) {
+                print(value);
+              },
+            ))
           ],
         ),
       ),
